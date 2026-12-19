@@ -24,7 +24,7 @@ class OrderSummaryTest {
             + "Discount: $0.00\n"
             + "Tax: $0.00\n"
             + "Total: $0.00";
-    assertEquals(expected, OrderSummary.summarize("Alice", new String[] {}, new double[] {}));
+    assertEquals(expected, OrderSummary.summarize("Alice", new String[]{}, new double[]{}));
   }
 
   @Test
@@ -41,7 +41,7 @@ class OrderSummaryTest {
             + "Total: $11.30";
     assertEquals(
         expected,
-        OrderSummary.summarize("Bob", new String[] {"Widget"}, new double[] {10.0}));
+        OrderSummary.summarize("Bob", new String[]{"Widget"}, new double[]{10.0}));
   }
 
   @Test
@@ -62,8 +62,8 @@ class OrderSummaryTest {
         expected,
         OrderSummary.summarize(
             "Cai",
-            new String[] {"Widget", "Gadget", "Doodad"},
-            new double[] {10.0, 20.0, 30.0}));
+            new String[]{"Widget", "Gadget", "Doodad"},
+            new double[]{10.0, 20.0, 30.0}));
   }
 
   @Test
@@ -83,14 +83,14 @@ class OrderSummaryTest {
         expected,
         OrderSummary.summarize(
             "Dana",
-            new String[] {"Monitor", "Keyboard"},
-            new double[] {100.0, 150.0}));
+            new String[]{"Monitor", "Keyboard"},
+            new double[]{100.0, 150.0}));
   }
 
   @Test
   void discountAppliesOnlyAboveTheThresholdNotAtIt() {
     String atThreshold =
-        OrderSummary.summarize("Eve", new String[] {"Chair"}, new double[] {200.0});
+        OrderSummary.summarize("Eve", new String[]{"Chair"}, new double[]{200.0});
     assertEquals(
         "Order summary for Eve\n"
             + "----------------------\n"

@@ -1,11 +1,11 @@
 /**
  * Exercise (Chapter 6: Generics) — a custom generic class and a bounded method.
- *
+ * <p>
  * {@code Box<T>} is a generic class: {@code T} is a type parameter that is
  * filled in when you create a box, e.g. {@code new Box<String>()}. Complete the
  * instance methods so a box can store and return a value of its type, and
  * complete the bounded generic method {@link #max}. Edit only this file.
- *
+ * <p>
  * Relevant reading: 6.1 Custom Generic Classes, 6.2 bounded type parameters.
  */
 public class Box<T> {
@@ -44,8 +44,8 @@ public class Box<T> {
    * {@code <T extends Comparable<T>>} guarantees the values can be compared with
    * {@code compareTo}.
    *
-   * @param a the first value
-   * @param b the second value
+   * @param a   the first value
+   * @param b   the second value
    * @param <T> a type that is comparable with itself
    * @return whichever of a and b is greater (a if they are equal)
    */

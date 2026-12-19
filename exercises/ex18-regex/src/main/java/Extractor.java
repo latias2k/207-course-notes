@@ -55,7 +55,9 @@ public class Extractor {
   private static final Pattern EMAIL =
       Pattern.compile("[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}");
 
-  /** The text used to replace each email address found by {@link #maskEmails(String)}. */
+  /**
+   * The text used to replace each email address found by {@link #maskEmails(String)}.
+   */
   private static final String MASK = "***";
 
   /**
@@ -71,7 +73,7 @@ public class Extractor {
     Matcher matcher = COURSE_CODE.matcher(text);
     while (matcher.find()) {
       results.add(matcher.group());
-  }
+    }
     return results;
   }
 
@@ -88,7 +90,7 @@ public class Extractor {
     Matcher matcher = COURSE_CODE.matcher(text);
     while (matcher.find()) {
       results.add(matcher.group(1));
-  }
+    }
     return results;
   }
 

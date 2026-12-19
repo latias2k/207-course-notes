@@ -8,7 +8,9 @@ import java.util.List;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-/** Tests for {@link Word}. Do NOT modify this file. */
+/**
+ * Tests for {@link Word}. Do NOT modify this file.
+ */
 class WordTest {
 
   @Test
